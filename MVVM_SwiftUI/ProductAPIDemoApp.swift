@@ -11,7 +11,9 @@ import SwiftUI
 struct ProductAPIDemoApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            NavigationStack{
+                ProductView()
+            }
         }
     }
 }

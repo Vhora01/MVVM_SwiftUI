@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		CDFB01142DC0A7FD00949D9B /* ProductAPIDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ProductAPIDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CDFB01142DC0A7FD00949D9B /* MVVM_SwiftUI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MVVM_SwiftUI.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		CDFB01162DC0A7FD00949D9B /* ProductAPIDemo */ = {
+		CDFB01162DC0A7FD00949D9B /* MVVM_SwiftUI */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = ProductAPIDemo;
+			path = MVVM_SwiftUI;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		CDFB010B2DC0A7FD00949D9B = {
 			isa = PBXGroup;
 			children = (
-				CDFB01162DC0A7FD00949D9B /* ProductAPIDemo */,
+				CDFB01162DC0A7FD00949D9B /* MVVM_SwiftUI */,
 				CDFB01152DC0A7FD00949D9B /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		CDFB01152DC0A7FD00949D9B /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				CDFB01142DC0A7FD00949D9B /* ProductAPIDemo.app */,
+				CDFB01142DC0A7FD00949D9B /* MVVM_SwiftUI.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		CDFB01132DC0A7FD00949D9B /* ProductAPIDemo */ = {
+		CDFB01132DC0A7FD00949D9B /* MVVM_SwiftUI */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = CDFB01222DC0A7FF00949D9B /* Build configuration list for PBXNativeTarget "ProductAPIDemo" */;
+			buildConfigurationList = CDFB01222DC0A7FF00949D9B /* Build configuration list for PBXNativeTarget "MVVM_SwiftUI" */;
 			buildPhases = (
 				CDFB01102DC0A7FD00949D9B /* Sources */,
 				CDFB01112DC0A7FD00949D9B /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				CDFB01162DC0A7FD00949D9B /* ProductAPIDemo */,
+				CDFB01162DC0A7FD00949D9B /* MVVM_SwiftUI */,
 			);
-			name = ProductAPIDemo;
+			name = MVVM_SwiftUI;
 			packageProductDependencies = (
 			);
 			productName = ProductAPIDemo;
-			productReference = CDFB01142DC0A7FD00949D9B /* ProductAPIDemo.app */;
+			productReference = CDFB01142DC0A7FD00949D9B /* MVVM_SwiftUI.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = CDFB010F2DC0A7FD00949D9B /* Build configuration list for PBXProject "ProductAPIDemo" */;
+			buildConfigurationList = CDFB010F2DC0A7FD00949D9B /* Build configuration list for PBXProject "MVVM_SwiftUI" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				CDFB01132DC0A7FD00949D9B /* ProductAPIDemo */,
+				CDFB01132DC0A7FD00949D9B /* MVVM_SwiftUI */,
 			);
 		};
 /* End PBXProject section */
@@ -251,7 +251,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"ProductAPIDemo/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"MVVM_SwiftUI/Preview Content\"";
 				DEVELOPMENT_TEAM = FNWN2U87WS;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -280,7 +280,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"ProductAPIDemo/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "\"MVVM_SwiftUI/Preview Content\"";
 				DEVELOPMENT_TEAM = FNWN2U87WS;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -305,7 +305,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		CDFB010F2DC0A7FD00949D9B /* Build configuration list for PBXProject "ProductAPIDemo" */ = {
+		CDFB010F2DC0A7FD00949D9B /* Build configuration list for PBXProject "MVVM_SwiftUI" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				CDFB01202DC0A7FF00949D9B /* Debug */,
@@ -314,7 +314,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		CDFB01222DC0A7FF00949D9B /* Build configuration list for PBXNativeTarget "ProductAPIDemo" */ = {
+		CDFB01222DC0A7FF00949D9B /* Build configuration list for PBXNativeTarget "MVVM_SwiftUI" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				CDFB01232DC0A7FF00949D9B /* Debug */,
